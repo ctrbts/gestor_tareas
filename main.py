@@ -7,10 +7,11 @@ from rich.panel import Panel
 from tareas import GestorTareas
 
 """
-Se utiliza la biblioteca Rich para mejorar la experiencia del usuario.
-
-Rich es una biblioteca de Python para añadir formato y estilo a la salida de la terminal.
+Se utiliza la biblioteca Rich para mejorar la experiencia del usuario. Rich es una biblioteca de Python para añadir formato y estilo a la salida de la terminal.
 Permite el uso de colores, tablas y paneles que convierten el texto plano en interfaces de línea de comandos modernas y fáciles de leer, lo que mejora enormemente la experiencia del usuario.
+
+El modulo Prompt de Rich se utiliza para solicitar datos al usuario. Pero no tiene soporte para internacionalización, por eso algunos textos se muestran en inglés.
+El modulo Console de Rich se utiliza para imprimir la salida de la terminal de manera formateada.
 """
 
 # Inicialización de Rich Console
